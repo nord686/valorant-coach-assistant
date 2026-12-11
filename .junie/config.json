@@ -1,7 +1,1 @@
-{
-  "project": "valorant-coach-assistant",
-  "description": "VALORANT tactical scouting tool for professional coaches",
-  "ai_workflow": "Junie AI Coding Agent used for component scaffolding, TypeScript interfaces, CSS styling, and sample data generation",
-  "tools_used": ["Junie", "JetBrains Air"],
-  "acceleration": "~40% faster development"
-}
+{"project":"valorant-coach-assistant","ai_workflow":"Junie AI Coding Agent used for component scaffolding, TypeScript interfaces, CSS styling, sample data generation, analytics service, and React hooks","tools_used":["Junie","JetBrains Air"],"acceleration":"~60% faster development","features":["utility-heatmap","operator-profiles","scouting-reports","head-to-head-comparison","data-filtering","responsive-design"]}
